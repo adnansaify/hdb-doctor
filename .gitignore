@@ -1,0 +1,22 @@
+# market data and downloads
+data/
+*.zip
+*.csv
+
+# built databases
+segdb/
+seg1/
+seg2/
+seg3/
+
+# kdb+ licence files and binaries (never commit these)
+*.lic
+q.exe
+
+# python
+.venv/
+__pycache__/
+
+# editor and OS
+.DS_Store
+Thumbs.db
